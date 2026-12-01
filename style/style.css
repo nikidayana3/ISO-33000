@@ -638,3 +638,242 @@ a {
     width: auto;
 }
 
+@media (min-width: 1280px) {
+    .contenedor {
+        max-width: 1000px;
+    }
+
+    .titulo,
+    .parte1 h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 1279px) {
+    .parte3,
+    .parte4,
+    .parte5,
+    .parte6,
+    .parte7,
+    .parte8,
+    .parte10 {
+        padding: 80px 0;
+    }
+
+    .links {
+        gap: 30px;
+    }
+
+    .dos-columnas {
+        gap: 60px;
+    }
+}
+
+@media (max-width: 920px) {
+    .parte1-caja {
+        gap: 40px;
+    }
+
+    .formulario {
+        flex-basis: 300px;
+    }
+
+    .pestanas {
+        flex-wrap: wrap;
+    }
+
+    .botones-tab {
+        flex-basis: 100px;
+    }
+
+    .contenido-tab {
+        flex: 1 1 calc(100% - 150px);
+    }
+
+    .foto-tab {
+        flex: 0 0 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .dos-columnas {
+        gap: 50px;
+    }
+
+    .parte2-caja {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .parte2 p {
+        max-width: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .parte3,
+    .parte4,
+    .parte5,
+    .parte6,
+    .parte7,
+    .parte8,
+    .parte10 {
+        padding: 60px 0;
+    }
+
+    .tres-columnas,
+    .cuadricula {
+        gap: 25px;
+    }
+
+    .hamburguesa {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+    }
+
+    .hamburguesa span {
+        width: 24px;
+        height: 2px;
+        background: #fff;
+    }
+
+    .menu-caja {
+        flex-wrap: wrap;
+    }
+
+    .logo-chico {
+        margin: 11px 0;
+    }
+
+    .links {
+        flex: 0 0 100%;
+        flex-direction: column;
+        gap: 0;
+        background: #000000;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .3s;
+    }
+
+    .links a {
+        padding: 14px 20px;
+        border-top: 1px solid #222;
+    }
+
+    .abrir:checked ~ .links {
+        max-height: 320px;
+    }
+
+    .parte1-caja {
+        flex-direction: column;
+    }
+
+    .parte1-texto {
+        text-align: center;
+    }
+
+    .logo-grande,
+    .parte1 h1,
+    .parte1 p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .parte1 .raya {
+        margin: 24px auto 20px;
+    }
+
+    .formulario {
+        flex: none;
+        max-width: 380px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .tres-columnas {
+        flex-direction: column;
+    }
+
+    .cuadricula {
+        flex-direction: column;
+    }
+
+    .tarjetas {
+        align-items: stretch;
+    }
+
+    .tarjetas,
+    .opiniones {
+        max-width: 380px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0;
+    }
+
+    .opiniones {
+        gap: 40px;
+    }
+
+    .dos-columnas {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .columna {
+        flex: none;
+        width: 100%;
+    }
+
+    .parte5 .columna:last-child {
+        order: -1;
+    }
+
+    .contacto {
+        flex-direction: column;
+    }
+
+    .contacto-columna {
+        flex: none;
+    }
+
+    .contacto textarea {
+        min-height: 120px;
+    }
+
+    .titulo,
+    .parte1 h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pestanas {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .botones-tab,
+    .contenido-tab,
+    .foto-tab {
+        flex: none;
+    }
+
+    .botones-tab {
+        flex-direction: row;
+    }
+
+    .botones-tab label {
+        flex: 1;
+        height: 60px;
+        border-bottom: none;
+        border-right: 1px solid #555;
+    }
+
+    .redes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
