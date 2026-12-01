@@ -432,12 +432,9 @@ a {
 
 .cuadricula {
     margin-top: 55px;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-}
-
-.cosa {
-    flex: 1 1 0;
 }
 
 .cosa img {
@@ -797,7 +794,7 @@ a {
     }
 
     .cuadricula {
-        flex-direction: column;
+        grid-template-columns: 1fr;
     }
 
     .tarjetas {
